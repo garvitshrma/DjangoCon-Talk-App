@@ -4,4 +4,4 @@
 [The BeeWare Project](https://beeware.org/). If you want to see more tools like Briefcase, please
 consider [becoming a financial member of BeeWare](https://beeware.org/membership).**
 
-A conference schedule app backed by Django
+A conference schedule app backed in Django
